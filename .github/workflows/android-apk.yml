@@ -1,3 +1,4 @@
+
 name: Build LifeOS Android APK
 
 on:
@@ -12,34 +13,51 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 20
 
-      - name: Set up Java
-        uses: actions/setup-java@v4
+      - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '21'
 
-      - name: Install JavaScript dependencies
+      - name: Install dependencies
         run: npm install
 
       - name: Generate Android project
         run: npx cap add android
 
-      - name: Copy LifeOS web app into Android project
+      - name: Add Maven Central mirror
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          android = Path("android")
+          mirror = 'maven { url "https://maven-central.storage-download.googleapis.com/maven2/" }'
+          for p in android.rglob("*.gradle*"):
+              s = p.read_text(encoding="utf-8")
+              if "mavenCentral()" in s:
+                  p.write_text(s.replace(
+                      "mavenCentral()",
+                      mirror + "\n        mavenCentral()"
+                  ), encoding="utf-8")
+          PY
+
+      - name: Sync app
         run: npx cap sync android
 
-      - name: Build debug APK
+      - name: Build APK
         working-directory: android
+        shell: bash
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug
+          for attempt in 1 2 3; do
+            ./gradlew assembleDebug --no-daemon --max-workers=2 && exit 0
+            sleep $((attempt * 30))
+          done
+          exit 1
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
