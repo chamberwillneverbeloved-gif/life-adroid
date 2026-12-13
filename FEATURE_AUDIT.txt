@@ -1,0 +1,39 @@
+LIFEOS FEATURE AUDIT — BASED ON THE PROVIDED LifeOS_Windows_Local_Fixed.zip
+
+PRESENT IN THE PROVIDED PROJECT
+- Overview dashboard
+- Projects with descriptions and tasks
+- Daily checklist
+- Tomorrow planner
+- 33 skills across four tiers, practice-session count, level and notes
+- 25-minute focus timer
+- Manual screen-time log
+- Money & goals: manual income, spending plans, categories and savings goals
+- Dark/light theme
+- LocalStorage persistence
+- JSON export/import
+- Windows desktop launcher
+
+ADDED IN THIS EXPANDED BUILD
+- My Tools catalogue (apps, websites, software, equipment, descriptions and links)
+- Completed Projects archive (complete, reopen or delete projects)
+- Random Notes (create, edit and delete)
+- Custom Lists (create lists, add/check/remove items)
+- Online Resources (web search and useful website shortcuts)
+
+NOT INCLUDED / STILL FUTURE WORK
+- Android Studio project and installable APK: the supplied ZIP had no Android source folder.
+- Android-specific responsive testing and native WebView packaging.
+- PWA manifest/service-worker shell: these files were not present in the supplied ZIP.
+- AI assistant: no AI model or API integration exists.
+- Automatic online information retrieval inside the dashboard: Online Resources opens external search/websites only.
+- Automatic screen-time monitoring or app blocking: screen-time is manually entered.
+- Bank connection, payment processing or money transfers: money records are manual.
+- Windows/Android synchronization: intentionally excluded as requested.
+- Central cloud database: intentionally excluded as requested.
+
+DATA AND PRIVACY
+- App data remains in local browser storage on this Windows PC.
+- Online search opens a search engine in a separate browser tab/window.
+- LifeOS does not send notes, project data or money records as part of a web search.
+- Back up using Settings > Export backup.

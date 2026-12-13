@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10131d"><title>LifeOS — Personal Command Center</title>
+<link rel="stylesheet" href="styles.css?v=20261208-expanded1">
+<link rel="stylesheet" href="android-ui.css?v=1">
+<script>try{if(window.Capacitor&&window.Capacitor.getPlatform&&window.Capacitor.getPlatform()==="android"){document.documentElement.classList.add("android-app");}}catch(e){}</script>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">L</div><div><b>LifeOS</b><small>PERSONAL COMMAND CENTER</small></div></div>
+    <nav id="nav">
+      <button class="nav-item active" data-view="overview">◫ <span>Overview</span></button>
+      <button class="nav-item" data-view="projects">▤ <span>Projects</span></button>
+      <button class="nav-item" data-view="daily">☑ <span>Daily checklist</span></button>
+      <button class="nav-item" data-view="skills">✧ <span>Skill development</span></button>
+      <button class="nav-item" data-view="tomorrow">◷ <span>Tomorrow plan</span></button>
+      <button class="nav-item" data-view="focus">◎ <span>Focus & screen time</span></button>
+      <button class="nav-item" data-view="money">₹ <span>Money & goals</span></button>
+      <button class="nav-item" data-view="tools">🧰 <span>My tools</span></button>
+      <button class="nav-item" data-view="completed">✓ <span>Completed projects</span></button>
+      <button class="nav-item" data-view="notes">✎ <span>Random notes</span></button>
+      <button class="nav-item" data-view="lists">☷ <span>My lists</span></button>
+      <button class="nav-item" data-view="online">↗ <span>Online</span></button>
+      <button class="nav-item" data-view="settings">⚙ <span>Settings</span></button>
+    </nav>
+    <div class="sidebar-note"><span class="dot"></span> Your progress, one day at a time.</div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow" id="today-label">YOUR WORKSPACE</div><h1 id="page-title">Overview</h1></div><div class="top-actions"><span class="sync-state" id="sync-state">● Local storage</span><button class="avatar" title="Settings" data-go="settings">U</button></div></header>
+    <section id="view" class="view"></section>
+    <footer>LifeOS · Build consistency, not perfection.</footer>
+  </main>
+</div>
+<div id="toast" class="toast"></div>
+<dialog id="modal"><form method="dialog" id="modal-form"><div class="modal-head"><h2 id="modal-title">Add item</h2><button class="icon-btn" value="cancel">✕</button></div><div id="modal-body"></div><div class="modal-actions"><button class="btn ghost" value="cancel">Cancel</button><button class="btn primary" id="modal-save" value="default">Save</button></div></form></dialog>
+<script src="app.js?v=20261208-expanded1"></script>
+</body></html>

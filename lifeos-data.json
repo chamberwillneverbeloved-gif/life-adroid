@@ -1,0 +1,363 @@
+{
+  "projects": [
+    {
+      "name": "molo",
+      "description": "molo",
+      "tasks": [
+        {
+          "title": "uyy",
+          "done": true
+        }
+      ],
+      "completed": false
+    },
+    {
+      "name": "jrvis",
+      "description": "vff",
+      "tasks": [
+        {
+          "title": "50 percentae don only optiization left and app ",
+          "done": true
+        }
+      ],
+      "completed": false
+    }
+  ],
+  "daily": {
+    "2026-12-08": [
+      {
+        "title": "Wake up and get ready",
+        "done": false
+      },
+      {
+        "title": "Exercise / movement",
+        "done": false
+      },
+      {
+        "title": "Study or learning",
+        "done": false
+      },
+      {
+        "title": "Work on one important project",
+        "done": false
+      },
+      {
+        "title": "Practice one personal-development skill",
+        "done": false
+      },
+      {
+        "title": "Plan the next day",
+        "done": false
+      }
+    ],
+    "2026-12-09": [
+      {
+        "title": "Wake up and get ready",
+        "done": true
+      },
+      {
+        "title": "Exercise / movement",
+        "done": false
+      },
+      {
+        "title": "Study or learning",
+        "done": false
+      },
+      {
+        "title": "Work on one important project",
+        "done": false
+      },
+      {
+        "title": "Practice one personal-development skill",
+        "done": false
+      },
+      {
+        "title": "Plan the next day",
+        "done": false
+      }
+    ]
+  },
+  "tomorrow": {
+    "date": "2026-12-09",
+    "tasks": []
+  },
+  "skills": [
+    {
+      "name": "Emotional intelligence",
+      "tier": "Tier 1 · Mental abilities",
+      "level": "Beginner",
+      "sessions": 2,
+      "notes": ""
+    },
+    {
+      "name": "Impulse control",
+      "tier": "Tier 1 · Mental abilities",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Critical thinking",
+      "tier": "Tier 1 · Mental abilities",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Logical reasoning",
+      "tier": "Tier 1 · Mental abilities",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Concentration",
+      "tier": "Tier 1 · Mental abilities",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Working memory",
+      "tier": "Tier 1 · Mental abilities",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Information retention",
+      "tier": "Tier 1 · Mental abilities",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Metacognition",
+      "tier": "Tier 1 · Mental abilities",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Psychological self-awareness",
+      "tier": "Tier 1 · Mental abilities",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Social intelligence",
+      "tier": "Tier 2 · Human interaction",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Empathy",
+      "tier": "Tier 2 · Human interaction",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Social perception",
+      "tier": "Tier 2 · Human interaction",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Communication",
+      "tier": "Tier 2 · Human interaction",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Confidence",
+      "tier": "Tier 2 · Human interaction",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Situational intelligence",
+      "tier": "Tier 2 · Human interaction",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Negotiation",
+      "tier": "Tier 2 · Human interaction",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Conflict resolution",
+      "tier": "Tier 2 · Human interaction",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Ethical persuasion",
+      "tier": "Tier 2 · Human interaction",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Business intelligence",
+      "tier": "Tier 3 · Practical intelligence",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Financial literacy",
+      "tier": "Tier 3 · Practical intelligence",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Leadership",
+      "tier": "Tier 3 · Practical intelligence",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Strategic thinking",
+      "tier": "Tier 3 · Practical intelligence",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Creativity",
+      "tier": "Tier 3 · Practical intelligence",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Technical competence",
+      "tier": "Tier 3 · Practical intelligence",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Adaptability",
+      "tier": "Tier 3 · Practical intelligence",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Moral reasoning",
+      "tier": "Tier 3 · Practical intelligence",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Strength",
+      "tier": "Tier 4 · Physical development",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Coordination",
+      "tier": "Tier 4 · Physical development",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Balance",
+      "tier": "Tier 4 · Physical development",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Mobility",
+      "tier": "Tier 4 · Physical development",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Endurance",
+      "tier": "Tier 4 · Physical development",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Reaction time",
+      "tier": "Tier 4 · Physical development",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    },
+    {
+      "name": "Athletic movement",
+      "tier": "Tier 4 · Physical development",
+      "level": "Beginner",
+      "sessions": 0,
+      "notes": ""
+    }
+  ],
+  "focus": {
+    "sessions": [],
+    "screen": []
+  },
+  "finance": {
+    "income": [
+      {
+        "source": "savin",
+        "amount": 100,
+        "date": "2026-12-8"
+      }
+    ],
+    "plans": [],
+    "goals": [],
+    "categories": [
+      "Education",
+      "Transport",
+      "Food",
+      "Savings",
+      "Personal",
+      "Projects"
+    ]
+  },
+  "tools": [
+    {
+      "name": "local ai",
+      "type": "website",
+      "url": "website/folder",
+      "notes": "local ai an aitat sruns on computer"
+    },
+    {
+      "name": "clinet scout/client finder",
+      "type": "website",
+      "url": "wesite",
+      "notes": "ind client locally"
+    },
+    {
+      "name": "capain cecke",
+      "type": "wesbsite ",
+      "url": "ebsite",
+      "notes": "capai cecker\n"
+    }
+  ],
+  "notes": [],
+  "customLists": [],
+  "theme": "dark"
+}
